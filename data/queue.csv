@@ -228,3 +228,4 @@ fetched_at,closed,available,time,label,color,hint,updated_at
 2026-12-29T09:01:13+00:00,False,True,5–20 min,🟢 Vihreä,green,hyvin tilaa,2026-12-27T15:36:40.521Z
 2026-12-29T18:01:02+00:00,True,False,Suljettu,Suljettu,,,
 2026-12-30T09:01:14+00:00,False,True,5–20 min,🟢 Vihreä,green,hyvin tilaa,2026-12-27T15:36:40.521Z
+2026-12-30T12:10:41+00:00,False,True,50+ min,🔴 Punainen,red,tupa täynnä,2026-12-30T12:05:48.256Z
